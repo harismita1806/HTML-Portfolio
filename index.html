@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #1e3a8a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 35px 10%;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .profile {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 15px;
+        }
+
+        .skills {
+            padding-left: 25px;
+        }
+
+        .project-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1 1 220px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        form {
+            max-width: 500px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Student | Web Development Enthusiast</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400"
+            alt="Laptop and computer workspace"
+            class="profile">
+
+        <p>
+            Hello! I am a college student interested in
+            technology, programming and web development.
+            I enjoy learning new skills and creating
+            innovative projects. My goal is to become
+            a successful software developer.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+            <li>C Programming</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400"
+                    alt="Computer displaying programming code">
+
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal website created using
+                    HTML and CSS to showcase my skills.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400"
+                    alt="Programming code on a computer screen">
+
+                <h3>Python Project</h3>
+                <p>
+                    A beginner-friendly application
+                    developed using Python programming.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400"
+                    alt="Technology and artificial intelligence robot">
+
+                <h3>AI Project</h3>
+                <p>
+                    An introductory project exploring
+                    Artificial Intelligence concepts.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="post">
+
+            <label for="name">Your Name:</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required>
+
+            <label for="email">Your Email:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required>
+
+            <label for="message">Your Message:</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message"
+                required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
